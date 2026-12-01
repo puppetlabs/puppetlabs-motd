@@ -125,14 +125,14 @@ RSpec/VerifiedDoubleReference:
   - spec/unit/puppet/provider/**/*_spec.rb
   - spec/unit/puppet/transport/**/*_spec.rb
 RSpec/ContextWording:
-  Description: rspec-puppet-facts uses the `context "on
+  Description: rspec-puppetlabs-facts uses the `context "on
   Prefixes:
   - when
   - with
   - without
   - 'on'
 Style/MixinUsage:
-  Description: rspec-puppet-facts requires the top-level `include RspecPuppetFacts`
+  Description: rspec-puppetlabs-facts requires the top-level `include RspecPuppetlabsFacts`
     idiom in spec_helper, which cannot be cleanly restructured without breaking the
     facts test harness. Scoped to spec_helper only (D-07).
   Exclude:
